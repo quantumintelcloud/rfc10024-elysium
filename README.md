@@ -1,6 +1,6 @@
-# Quantum Super Intelligent on Elysium
+# Quantum Super Intelligence on Elysium
 
-The protocol core behind [Quantum Super Intelligent](https://quantumintel.cloud): X25519MLKEM768 reader keys and sealed
+The protocol core behind [Quantum Super Intelligence](https://quantumintel.cloud): X25519MLKEM768 reader keys and sealed
 envelopes on Elysium (chain 99901), built on the hybrid key agreement of
 [RFC 10024](https://www.rfc-editor.org/info/rfc10024).
 
@@ -13,7 +13,7 @@ by the IETF, the RFC Editor or the RFC's authors.
 
 ## $QINTEL
 
-The coin of Quantum Super Intelligent on Elysium.
+The coin of Quantum Super Intelligence on Elysium.
 
 | | |
 | --- | --- |
