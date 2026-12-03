@@ -1,0 +1,8 @@
+{
+  "name": "rfc10024-elysium",
+  "version": "0.1.0",
+  "description": "X25519MLKEM768 reader keys and sealed envelopes on Elysium, after RFC 10024.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node test/pq.mjs" }
+}
