@@ -1,6 +1,6 @@
-# RFC 10024 on Elysium
+# Quantum Super Intelligent on Elysium
 
-The protocol core behind [quantumintel.cloud](https://quantumintel.cloud): X25519MLKEM768 reader keys and sealed
+The protocol core behind [Quantum Super Intelligent](https://quantumintel.cloud): X25519MLKEM768 reader keys and sealed
 envelopes on Elysium (chain 99901), built on the hybrid key agreement of
 [RFC 10024](https://www.rfc-editor.org/info/rfc10024).
 
@@ -10,6 +10,17 @@ quantum security dashboard and the in-browser key store) is not published here.
 
 RFC 10024 is an IETF Proposed Standard. This is an independent implementation; it is not affiliated with or endorsed
 by the IETF, the RFC Editor or the RFC's authors.
+
+## $QINTEL
+
+The coin of Quantum Super Intelligent on Elysium.
+
+| | |
+| --- | --- |
+| Contract address | `0x65c5C25E1ea87314E3a0F54Cb50ded8901D6803b` |
+| Trade | [montramarkets.xyz](https://montramarkets.xyz/token/0x65c5c25e1ea87314e3a0f54cb50ded8901d6803b) |
+| Site | [quantumintel.cloud](https://quantumintel.cloud) |
+| X | [@UseQuantumIntel](https://x.com/UseQuantumIntel) |
 
 ## What is here
 
@@ -52,8 +63,7 @@ open.
 
 ## The contract
 
-Live on Elysium at [`0x254F8D3BaE3dD4f5eb229ebD415c76C82B94E11F`](https://elysium.kinetiq.xyz/explorer/address/0x254F8D3BaE3dD4f5eb229ebD415c76C82B94E11F)
-(block 16,200,775), with an exact match on [Sourcify](https://repo.sourcify.dev/99901/0x254F8D3BaE3dD4f5eb229ebD415c76C82B94E11F).
+Live on Elysium since block 16,200,775, with an exact match on [Sourcify](https://repo.sourcify.dev/99901/0x254F8D3BaE3dD4f5eb229ebD415c76C82B94E11F).
 
 `Rfc10024` keeps a hash of each wallet's live share and emits the share itself in `KeyPublished`; senders read it back
 from the log and check it against the hash. `seal(to, keyVersion, envelope)` checks the envelope bounds and the key
